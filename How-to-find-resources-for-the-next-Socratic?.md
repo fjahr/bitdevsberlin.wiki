@@ -6,7 +6,7 @@ As you get started with your first Socratic meetup we would recommend you mostly
 - Optech Newsletter
 - 
 
-## BIPs, PRs etc.
+## BIPs, BOLTs, PRs etc.
 - Filtering functions in github
 
 ## Research
